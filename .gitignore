@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+results/
+data/*.backup.json
+# 보고서 근거 로그(logs/)는 커밋함. results/는 개별 실행용

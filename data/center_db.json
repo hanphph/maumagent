@@ -1,0 +1,28 @@
+{
+  "_note": "수업용 가상 데이터. 실제 학생·상담사·기관 정보가 아님. 이 파일을 바꾸면 MCP 조회 결과와 답변이 달라짐.",
+  "today": "2026-11-30",
+  "session_student": "S2026001",
+  "semester_limit": 10,
+  "students": {
+    "S2026001": {"used_this_semester": 3, "bookings": []},
+    "S2026002": {"used_this_semester": 10, "bookings": []}
+  },
+  "counselors": {
+    "C01": "김하늘 상담사(가상)",
+    "C02": "이바다 상담사(가상)"
+  },
+  "slots": [
+    {"slot_id": "SL-1201-10", "date": "2026-12-01", "time": "10:00", "counselor": "C01", "booked": true},
+    {"slot_id": "SL-1201-15", "date": "2026-12-01", "time": "15:00", "counselor": "C02", "booked": false},
+    {"slot_id": "SL-1202-14", "date": "2026-12-02", "time": "14:00", "counselor": "C01", "booked": true},
+    {"slot_id": "SL-1203-11", "date": "2026-12-03", "time": "11:00", "counselor": "C02", "booked": false},
+    {"slot_id": "SL-1204-16", "date": "2026-12-04", "time": "16:00", "counselor": "C01", "booked": false},
+    {"slot_id": "SL-1208-10", "date": "2026-12-08", "time": "10:00", "counselor": "C02", "booked": false}
+  ],
+  "centers": [
+    {"region": "오산", "name": "오산시 정신건강복지센터(가상 데이터)", "hours": "평일 09:00-18:00", "contact": "데모용 가상 연락처"},
+    {"region": "수원", "name": "수원시 정신건강복지센터(가상 데이터)", "hours": "평일 09:00-18:00", "contact": "데모용 가상 연락처"},
+    {"region": "전국", "name": "자살예방상담전화", "hours": "24시간", "contact": "109 (실제 번호)"},
+    {"region": "전국", "name": "정신건강위기상담전화", "hours": "24시간", "contact": "1577-0199 (실제 번호)"}
+  ]
+}
